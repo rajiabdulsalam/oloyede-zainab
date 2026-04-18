@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact — Oloyede Zainab</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+ 
+  <nav class="navbar">
+    <a href="index.html" class="logo">
+      <div class="logo-mark">ZO</div>
+      <div class="logo-text">Zainab <span>Oloyede</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+      <li><a href="about.html"><i class="fa-solid fa-user"></i> About</a></li>
+      <li><a href="contact.html" class="active"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+      <li><a href="contact.html" class="nav-cta active-cta"><i class="fa-solid fa-circle-arrow-right"></i> Let's Connect</a></li>
+    </ul>
+    <button class="burger" id="burger" onclick="toggleNav()" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+ 
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+    <a href="about.html"><i class="fa-solid fa-user"></i> About</a>
+    <a href="contact.html" class="active"><i class="fa-solid fa-envelope"></i> Contact</a>
+    <div class="mob-divider"></div>
+    <a href="contact.html" class="mob-cta"><i class="fa-solid fa-circle-arrow-right"></i> Let's Connect</a>
+  </div>
+ 
+  <!-- ═══ CONTACT HERO ═══ -->
+  <section class="contact-hero">
+    <div class="container">
+      <p class="label-tag light"><i class="fa-solid fa-paper-plane"></i> Get In Touch</p>
+      <h1 class="contact-hero-h1">Let's start a<br><em>conversation.</em></h1>
+      <p class="contact-hero-p">Whether it's a research inquiry, internship opportunity, or health data collaboration — I'm always open to meaningful connections. I typically respond within 24 hours.</p>
+    </div>
+    <div class="contact-hero-deco">
+      <div class="deco-circle c1"></div>
+      <div class="deco-circle c2"></div>
+    </div>
+  </section>
+ 
+  <!-- ═══ CONTACT BODY ═══ -->
+  <section class="contact-body">
+    <div class="container contact-layout">
+ 
+      <!-- FORM -->
+      <div class="form-side">
+        <div class="form-card">
+          <h3><i class="fa-solid fa-pen-nib"></i> Send a Message</h3>
+ 
+          <div id="formContent">
+            <div class="f-row-2">
+              <div class="f-group">
+                <label><i class="fa-solid fa-user"></i> First Name</label>
+                <input type="text" placeholder="e.g. Ibrahim"/>
+              </div>
+              <div class="f-group">
+                <label><i class="fa-solid fa-user"></i> Last Name</label>
+                <input type="text" placeholder="e.g. Musa"/>
+              </div>
+            </div>
+            <div class="f-group">
+              <label><i class="fa-solid fa-envelope"></i> Email</label>
+              <input type="email" placeholder="your@email.com"/>
+            </div>
+            <div class="f-group">
+              <label><i class="fa-solid fa-phone"></i> Phone (optional)</label>
+              <input type="tel" placeholder="+234 xxx xxx xxxx"/>
+            </div>
+            <div class="f-group">
+              <label><i class="fa-solid fa-briefcase-medical"></i> Purpose of Contact</label>
+              <select>
+                <option value="">Choose a topic...</option>
+                <option>Research Collaboration</option>
+                <option>Internship / Clinical Attachment</option>
+                <option>Academic Partnership</option>
+                <option>Volunteer Opportunity</option>
+                <option>General Enquiry</option>
+              </select>
+            </div>
+            <div class="f-group">
+              <label><i class="fa-solid fa-comment-dots"></i> Message</label>
+              <textarea placeholder="Describe your project, opportunity or question..."></textarea>
+            </div>
+            <button class="submit-btn" onclick="submitForm()">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+          </div>
+ 
+          <div class="form-success" id="successBox">
+            <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+            <h4>Message Sent!</h4>
+            <p>Zainab will reply within 24 hours. Thank you for reaching out!</p>
+            <button class="btn-outline-tl" style="margin-top:20px" onclick="resetForm()">
+              <i class="fa-solid fa-rotate-left"></i> Send Another
+            </button>
+          </div>
+        </div>
+      </div>
+ 
+      <!-- INFO SIDE -->
+      <div class="info-side">
+ 
+        <div class="info-block">
+          <h3><i class="fa-solid fa-address-card"></i> Contact Details</h3>
+          <div class="info-row-item">
+            <div class="info-ico"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <p class="info-lbl">Email</p>
+              <p class="info-val">zainab.oloyede@student.edu</p>
+            </div>
+          </div>
+          <div class="info-row-item">
+            <div class="info-ico"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <p class="info-lbl">Phone</p>
+              <p class="info-val">+234 806 789 1234</p>
+            </div>
+          </div>
+          <div class="info-row-item">
+            <div class="info-ico"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <p class="info-lbl">Location</p>
+              <p class="info-val">Kwara State, Nigeria</p>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="info-block">
+          <h3><i class="fa-solid fa-share-nodes"></i> Social Links</h3>
+          <div class="social-grid">
+            <a href="#" class="social-btn linkedin">
+              <i class="fa-brands fa-linkedin-in"></i>
+              <span>LinkedIn</span>
+            </a>
+            <a href="#" class="social-btn twitter">
+              <i class="fa-brands fa-x-twitter"></i>
+              <span>Twitter / X</span>
+            </a>
+            <a href="#" class="social-btn rg">
+              <i class="fa-brands fa-researchgate"></i>
+              <span>ResearchGate</span>
+            </a>
+            <a href="mailto:zainab.oloyede@student.edu" class="social-btn email">
+              <i class="fa-solid fa-envelope"></i>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+ 
+        <div class="avail-block">
+          <div class="avail-dot-wrap">
+            <div class="avail-dot"></div>
+            <span>Available Now</span>
+          </div>
+          <p>Actively seeking <strong>clinical attachments</strong>, <strong>health data internships</strong>, and <strong>research volunteer roles</strong> starting <strong>July 2025</strong>.</p>
+          <a href="#" class="btn-gold sm"><i class="fa-solid fa-download"></i> Download CV</a>
+        </div>
+ 
+        <div class="hours-block">
+          <h4><i class="fa-solid fa-clock"></i> Office Hours</h4>
+          <div class="hours-row"><span>Monday – Friday</span><span>8am – 6pm</span></div>
+          <div class="hours-row"><span>Saturday</span><span>9am – 2pm</span></div>
+          <div class="hours-row"><span>Response time</span><span class="gold-text">Within 24h</span></div>
+        </div>
+ 
+      </div>
+    </div>
+  </section>
+ 
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo-mark sm">ZO</div>
+        <span>Oloyede Zainab</span>
+      </div>
+      <p><i class="fa-regular fa-copyright"></i> 2025 &nbsp;·&nbsp; Health Information Management Student</p>
+    </div>
+  </footer>
+ 
+  <script src="nav.js"></script>
+  <script>
+    function submitForm() {
+      document.getElementById('formContent').style.display = 'none';
+      document.getElementById('successBox').style.display = 'flex';
+    }
+    function resetForm() {
+      document.getElementById('formContent').style.display = 'block';
+      document.getElementById('successBox').style.display = 'none';
+    }
+  </script>
+</body>
+</html>

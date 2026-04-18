@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About — Oloyede Zainab</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+ 
+  <nav class="navbar">
+    <a href="index.html" class="logo">
+      <div class="logo-mark">ZO</div>
+      <div class="logo-text">Zainab <span>Oloyede</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+      <li><a href="about.html" class="active"><i class="fa-solid fa-user"></i> About</a></li>
+      <li><a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+      <li><a href="contact.html" class="nav-cta"><i class="fa-solid fa-circle-arrow-right"></i> Let's Connect</a></li>
+    </ul>
+    <button class="burger" id="burger" onclick="toggleNav()" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+ 
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+    <a href="about.html" class="active"><i class="fa-solid fa-user"></i> About</a>
+    <a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a>
+    <div class="mob-divider"></div>
+    <a href="contact.html" class="mob-cta"><i class="fa-solid fa-circle-arrow-right"></i> Let's Connect</a>
+  </div>
+ 
+  <!-- ═══ ABOUT HERO — HORIZONTAL SPLIT ═══ -->
+  <section class="about-hero">
+    <div class="about-hero-inner">
+      <div class="about-hero-text">
+        <p class="label-tag"><i class="fa-solid fa-user-graduate"></i> About Me</p>
+        <h1>Student. Analyst.<br><em>Future HIM Professional.</em></h1>
+        <p>A Osun-born health information management student committed to reshaping how health data is collected, managed, and used to improve lives.</p>
+      </div>
+      <div class="about-hero-photo">
+        <!--
+          YOUR PHOTO: Save as "zainab-photo.jpg"
+        -->
+        <img src="./image.png" alt="Oloyede Zainab"
+          class="about-img"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"/>
+        <div class="about-img-ph">
+          <i class="fa-solid fa-camera"></i>
+          <span>zainab-photo.jpg</span>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ═══ IDENTITY STRIP ═══ -->
+  <div class="identity-strip">
+    <div class="identity-strip-inner">
+      <div class="id-chip"><i class="fa-solid fa-id-badge"></i> <span>25/1217</span></div>
+      <div class="id-chip"><i class="fa-solid fa-building-columns"></i> <span>Faculty of Health Sciences</span></div>
+      <div class="id-chip"><i class="fa-solid fa-layer-group"></i> <span>200 Level</span></div>
+      <div class="id-chip"><i class="fa-solid fa-calendar"></i> <span>Session 2025/2026</span></div>
+      <div class="id-chip"><i class="fa-solid fa-location-dot"></i> <span>Kwara State, Nigeria</span></div>
+      <div class="id-chip gpa-chip"><i class="fa-solid fa-star"></i> <span>GPA: 4.4 / 5.0</span></div>
+    </div>
+  </div>
+ 
+  <!-- ═══ MAIN ABOUT CONTENT ═══ -->
+  <section class="about-body">
+    <div class="container about-layout">
+ 
+      <!-- Timeline / Left column -->
+      <div class="about-col-left">
+        <div class="about-card">
+          <h3><i class="fa-solid fa-feather-pointed"></i> My Story</h3>
+          <p>Growing up in Osun State, I witnessed firsthand the chaos that comes with poorly managed health records .... patients repeating their histories to every new doctor, lost test results, duplicate files. I chose Health Information Management because I knew this was a problem with a solution.</p>
+          <p>Today I'm building expertise in medical coding, EHR systems, and health data governance. My goal is to work with health institutions and technology companies to build systems that put patient data at the heart of better care.</p>
+          <p>Beyond academics, I volunteer with health outreach programmes and actively study global health informatics trends, particularly around Africa's digital health transformation journey.</p>
+        </div>
+ 
+        <!-- Education Timeline -->
+        <div class="about-card">
+          <h3><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+          <div class="edu-timeline">
+            <div class="edu-item">
+              <div class="edu-year">2023 – Present</div>
+              <div class="edu-body">
+                <h4>B.Sc. Health Information Management</h4>
+                <p>Faculty of Health Sciences</p>
+                <div class="edu-badge"><i class="fa-solid fa-star"></i> GPA: 3.9 / 4.0 &nbsp;·&nbsp; 200 Level</div>
+              </div>
+            </div>
+            <div class="edu-item">
+              <div class="edu-year">2020 – 2023</div>
+              <div class="edu-body">
+                <h4>WAEC / SSCE</h4>
+                <p>Ansarudeen Girls College, osogbo</p>
+                <div class="edu-badge"><i class="fa-solid fa-check"></i> 8 A's, Distinction</div>
+              </div>
+            </div>
+          </div>
+        </div>
+ 
+        <!-- Achievements -->
+        <div class="about-card">
+          <h3><i class="fa-solid fa-trophy"></i> Awards & Achievements</h3>
+          <div class="achieve-list">
+            <div class="achieve-row">
+              <div class="achieve-num">01</div>
+              <div>
+                <h4>Best 100-Level Student</h4>
+                <p>Faculty of Health Sciences — 2023/2024</p>
+              </div>
+            </div>
+            <div class="achieve-row">
+              <div class="achieve-num">02</div>
+              <div>
+                <h4>Dean's List — 2 Consecutive Semesters</h4>
+                <p>Academic Excellence Recognition</p>
+              </div>
+            </div>
+            <div class="achieve-row">
+              <div class="achieve-num">03</div>
+              <div>
+                <h4>WHO Open Health Data Certificate</h4>
+                <p>World Health Organization — 2024</p>
+              </div>
+            </div>
+            <div class="achieve-row">
+              <div class="achieve-num">04</div>
+              <div>
+                <h4>NCDC Epidemiology Volunteer — 2024</h4>
+                <p>Disease Surveillance & Data Entry</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+ 
+      <!-- Right column: skills + courses + interests -->
+      <div class="about-col-right">
+ 
+        <!-- Skills -->
+        <div class="about-card">
+          <h3><i class="fa-solid fa-chart-bar"></i> Technical Skills</h3>
+          <div class="skills-vertical">
+            <div class="sv-item">
+              <div class="sv-top"><span><i class="fa-solid fa-file-medical-alt"></i> Medical Records Management</span><span class="sv-pct">90%</span></div>
+              <div class="sv-track"><div class="sv-fill" style="width:90%"></div></div>
+            </div>
+            <div class="sv-item">
+              <div class="sv-top"><span><i class="fa-solid fa-code-branch"></i> ICD-11 Medical Coding</span><span class="sv-pct">82%</span></div>
+              <div class="sv-track"><div class="sv-fill" style="width:82%"></div></div>
+            </div>
+            <div class="sv-item">
+              <div class="sv-top"><span><i class="fa-solid fa-laptop-medical"></i> EHR & Health Informatics</span><span class="sv-pct">76%</span></div>
+              <div class="sv-track"><div class="sv-fill" style="width:76%"></div></div>
+            </div>
+            <div class="sv-item">
+              <div class="sv-top"><span><i class="fa-solid fa-chart-simple"></i> Biostatistics & Research</span><span class="sv-pct">74%</span></div>
+              <div class="sv-track"><div class="sv-fill" style="width:74%"></div></div>
+            </div>
+            <div class="sv-item">
+              <div class="sv-top"><span><i class="fa-solid fa-shield-halved"></i> Data Privacy (NDPR/HIPAA)</span><span class="sv-pct">70%</span></div>
+              <div class="sv-track"><div class="sv-fill" style="width:70%"></div></div>
+            </div>
+          </div>
+        </div>
+ 
+        <!-- Current Courses -->
+        <div class="about-card">
+          <h3><i class="fa-solid fa-book-open-reader"></i> Current Courses</h3>
+          <div class="courses-wrap">
+            <div class="course-item"><i class="fa-solid fa-hospital"></i> Hospital Administration</div>
+            <div class="course-item"><i class="fa-solid fa-stethoscope"></i> Anatomy & Physiology</div>
+            <div class="course-item"><i class="fa-solid fa-file-waveform"></i> Medical Terminology</div>
+            <div class="course-item"><i class="fa-solid fa-chart-simple"></i> Biostatistics I</div>
+            <div class="course-item"><i class="fa-solid fa-laptop-medical"></i> Health Informatics I</div>
+            <div class="course-item"><i class="fa-solid fa-scale-balanced"></i> Health Law & Ethics</div>
+            <div class="course-item"><i class="fa-solid fa-code-branch"></i> Disease Classification</div>
+            <div class="course-item"><i class="fa-solid fa-people-group"></i> Community Health</div>
+          </div>
+        </div>
+ 
+        <!-- Languages -->
+        <div class="about-card">
+          <h3><i class="fa-solid fa-language"></i> Languages</h3>
+          <div class="lang-list">
+            <div class="lang-row">
+              <span><i class="fa-solid fa-circle-check"></i> English</span>
+              <span class="lang-level fluent">Fluent</span>
+            </div>
+            <div class="lang-row">
+              <span><i class="fa-solid fa-circle-check"></i> Yoruba</span>
+              <span class="lang-level native">Native</span>
+            </div>
+            <div class="lang-row">
+              <span><i class="fa-solid fa-circle-check"></i> Arabic</span>
+              <span class="lang-level basic">Basic</span>
+            </div>
+          </div>
+        </div>
+ 
+        <!-- Interests -->
+        <div class="about-card">
+          <h3><i class="fa-solid fa-heart"></i> Interests</h3>
+          <div class="interest-wrap">
+            <span class="int-chip"><i class="fa-solid fa-laptop-medical"></i> Digital Health</span>
+            <span class="int-chip"><i class="fa-solid fa-earth-africa"></i> Global Health Policy</span>
+            <span class="int-chip"><i class="fa-solid fa-pen-nib"></i> Academic Writing</span>
+            <span class="int-chip"><i class="fa-solid fa-brain"></i> AI in Healthcare</span>
+            <span class="int-chip"><i class="fa-solid fa-book-open"></i> Reading</span>
+            <span class="int-chip"><i class="fa-solid fa-seedling"></i> Nutrition</span>
+            <span class="int-chip"><i class="fa-solid fa-music"></i> Nasheeds</span>
+            <span class="int-chip"><i class="fa-solid fa-camera"></i> Photography</span>
+          </div>
+        </div>
+ 
+      </div>
+    </div>
+  </section>
+ 
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo-mark sm">ZO</div>
+        <span>Oloyede Zainab</span>
+      </div>
+      <p><i class="fa-regular fa-copyright"></i> 2025 &nbsp;·&nbsp; Health Information Management Student</p>
+    </div>
+  </footer>
+ 
+  <script src="nav.js"></script>
+</body>
+</html>

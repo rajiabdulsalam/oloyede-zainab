@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Oloyede Zainab — Health Information Management</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+ 
+  <!-- ═══ NAVBAR ═══ -->
+  <nav class="navbar">
+    <a href="index.html" class="logo">
+      <div class="logo-mark">ZO</div>
+      <div class="logo-text">Zainab <span>Oloyede</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active"><i class="fa-solid fa-house"></i> Home</a></li>
+      <li><a href="about.html"><i class="fa-solid fa-user"></i> About</a></li>
+      <li><a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+      <li><a href="contact.html" class="nav-cta"><i class="fa-solid fa-circle-arrow-right"></i> Let's Connect</a></li>
+    </ul>
+    <button class="burger" id="burger" onclick="toggleNav()" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+ 
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html" class="active"><i class="fa-solid fa-house"></i> Home</a>
+    <a href="about.html"><i class="fa-solid fa-user"></i> About</a>
+    <a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a>
+    <div class="mob-divider"></div>
+    <a href="contact.html" class="mob-cta"><i class="fa-solid fa-circle-arrow-right"></i> Let's Connect</a>
+  </div>
+ 
+  <!-- ═══ HERO — SPLIT LAYOUT ═══ -->
+  <section class="hero">
+ 
+    <!-- Left dark panel -->
+    <div class="hero-left">
+      <div class="hero-left-inner">
+        <div class="hero-pretitle">
+          <span class="dot-line"></span>
+          <span>HIM Student · 200 Level · 2024/2025</span>
+        </div>
+        <h1>Oloyede<br><em>Zainab.</em></h1>
+        <p class="hero-desc">Bridging health systems and data intelligence — one record at a time. Passionate about how well-managed health information transforms patient care across Nigeria and beyond.</p>
+ 
+        <div class="id-plate">
+          <div class="id-plate-row">
+            <div class="id-cell">
+              <i class="fa-solid fa-id-badge"></i>
+              <div>
+                <small>Student ID</small>
+                <strong>25/1217</strong>
+              </div>
+            </div>
+            <div class="id-cell">
+              <i class="fa-solid fa-building-columns"></i>
+              <div>
+                <small>Faculty</small>
+                <strong>Health Sciences</strong>
+              </div>
+            </div>
+          </div>
+          <div class="id-plate-row">
+            <div class="id-cell">
+              <i class="fa-solid fa-book-medical"></i>
+              <div>
+                <small>Department</small>
+                <strong>Health Info. Mgt</strong>
+              </div>
+            </div>
+            <div class="id-cell">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <small>State</small>
+                <strong>Osun, Nigeria</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="hero-btns">
+          <a href="about.html" class="btn-gold"><i class="fa-solid fa-user"></i> View Profile</a>
+          <a href="contact.html" class="btn-outline-wt"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+        </div>
+ 
+        <div class="hero-socials">
+          <a href="#" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" title="Twitter/X"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" title="ResearchGate"><i class="fa-brands fa-researchgate"></i></a>
+        </div>
+      </div>
+    </div>
+ 
+    <!-- Right photo panel -->
+    <div class="hero-right">
+      <div class="hero-photo-wrap">
+        <!--
+          YOUR PHOTO: Save as "zainab-photo.jpg" in this folder.
+          Best: 500x650px portrait, clear background preferred.
+        -->
+        <img
+          src="./image.png"
+          alt="Oloyede Zainab"
+          class="hero-photo"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"
+        />
+        <div class="photo-ph">
+          <i class="fa-solid fa-camera"></i>
+          <span>Add Your Photo</span>
+          <code>zainab-photo.jpg</code>
+        </div>
+      </div>
+      <!-- Floating accent card -->
+      <div class="float-card">
+        <i class="fa-solid fa-heart-pulse"></i>
+        <div>
+          <strong>Health Informatics</strong>
+          <small>Specialisation Track</small>
+        </div>
+      </div>
+      <div class="float-gpa">
+        <strong>4.4</strong>
+        <span>GPA</span>
+      </div>
+    </div>
+ 
+  </section>
+ 
+  <!-- ═══ MARQUEE TICKER ═══ -->
+  <div class="ticker-bar">
+    <div class="ticker-track">
+      <span><i class="fa-solid fa-circle-dot"></i> Health Data Management</span>
+      <span><i class="fa-solid fa-circle-dot"></i> Medical Coding ICD-11</span>
+      <span><i class="fa-solid fa-circle-dot"></i> Electronic Health Records</span>
+      <span><i class="fa-solid fa-circle-dot"></i> Biostatistics</span>
+      <span><i class="fa-solid fa-circle-dot"></i> Patient Privacy & Ethics</span>
+      <span><i class="fa-solid fa-circle-dot"></i> Community Health</span>
+      <span><i class="fa-solid fa-circle-dot"></i> Clinical Research</span>
+      <span><i class="fa-solid fa-circle-dot"></i> Health Data Management</span>
+      <span><i class="fa-solid fa-circle-dot"></i> Medical Coding ICD-11</span>
+      <span><i class="fa-solid fa-circle-dot"></i> Electronic Health Records</span>
+      <span><i class="fa-solid fa-circle-dot"></i> Biostatistics</span>
+      <span><i class="fa-solid fa-circle-dot"></i> Patient Privacy & Ethics</span>
+      <span><i class="fa-solid fa-circle-dot"></i> Community Health</span>
+      <span><i class="fa-solid fa-circle-dot"></i> Clinical Research</span>
+    </div>
+  </div>
+ 
+  <!-- ═══ ABOUT SNAPSHOT ═══ -->
+  <section class="snapshot-section">
+    <div class="container">
+      <div class="snapshot-grid">
+        <div class="snapshot-left">
+          <p class="label-tag"><i class="fa-solid fa-user-graduate"></i> Who I Am</p>
+          <h2>A student driven by<br><em>data, care & purpose.</em></h2>
+          <p>I'm Zainab, a 200-level Health Information Management student with a deep curiosity about the systems that keep healthcare running. From how a patient's record is stored to how disease trends are tracked nationally — I want to understand all of it.</p>
+          <p>I believe that behind every health statistic is a human story, and my job is to make sure those stories are captured accurately, protected fiercely, and used wisely.</p>
+          <a href="about.html" class="text-link"><i class="fa-solid fa-arrow-right"></i> Read full story</a>
+        </div>
+        <div class="snapshot-right">
+          <div class="stat-cards">
+            <div class="stat-card teal">
+              <i class="fa-solid fa-star"></i>
+              <strong>4.4</strong>
+              <span>Current GPA</span>
+            </div>
+            <div class="stat-card gold">
+              <i class="fa-solid fa-award"></i>
+              <strong>5</strong>
+              <span>Certifications</span>
+            </div>
+            <div class="stat-card dark">
+              <i class="fa-solid fa-hospital-user"></i>
+              <strong>2×</strong>
+              <span>Clinical Attachments</span>
+            </div>
+            <div class="stat-card outline">
+              <i class="fa-solid fa-hands-holding-circle"></i>
+              <strong>6+</strong>
+              <span>Volunteer Months</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ═══ SKILLS ═══ -->
+  <section class="skills-section">
+    <div class="container">
+      <p class="label-tag"><i class="fa-solid fa-layer-group"></i> Competencies</p>
+      <h2 class="section-h2">Skills & Knowledge Areas</h2>
+      <div class="skills-list">
+        <div class="skill-row">
+          <div class="skill-meta">
+            <i class="fa-solid fa-file-medical"></i>
+            <span>Medical Records Mgt</span>
+          </div>
+          <div class="skill-bar-track"><div class="skill-fill" style="width:90%"><span>90%</span></div></div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-meta">
+            <i class="fa-solid fa-code-branch"></i>
+            <span>ICD-11 Medical Coding</span>
+          </div>
+          <div class="skill-bar-track"><div class="skill-fill" style="width:82%"><span>82%</span></div></div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-meta">
+            <i class="fa-solid fa-database"></i>
+            <span>EHR Systems & Informatics</span>
+          </div>
+          <div class="skill-bar-track"><div class="skill-fill" style="width:76%"><span>76%</span></div></div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-meta">
+            <i class="fa-solid fa-chart-pie"></i>
+            <span>Health Statistics & Research</span>
+          </div>
+          <div class="skill-bar-track"><div class="skill-fill" style="width:74%"><span>74%</span></div></div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-meta">
+            <i class="fa-solid fa-shield-halved"></i>
+            <span>Patient Data Privacy (NDPR)</span>
+          </div>
+          <div class="skill-bar-track"><div class="skill-fill" style="width:70%"><span>70%</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ═══ PROJECTS ═══ -->
+  <section class="projects-section">
+    <div class="container">
+      <p class="label-tag"><i class="fa-solid fa-folder-open"></i> Portfolio</p>
+      <h2 class="section-h2">Featured Projects</h2>
+      <div class="projects-grid">
+ 
+        <div class="proj-card featured">
+          <div class="proj-img">
+            <!--
+              SCREENSHOT: Save as "project1.jpg" (600x400px recommended)
+            -->
+            <img src="project1.jpg" alt="EHR Research"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"/>
+            <div class="proj-img-ph"><i class="fa-solid fa-image"></i><span>project1.jpg</span></div>
+            <div class="proj-label">Featured</div>
+          </div>
+          <div class="proj-info">
+            <div class="proj-tags"><span>EHR</span><span>Research</span><span>Data Analysis</span></div>
+            <h3>Electronic Health Records Adoption Study</h3>
+            <p>An in-depth research study on EHR system adoption barriers in secondary hospitals across Kwara State — with policy recommendations for improvement.</p>
+            <a href="#" class="proj-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Report</a>
+          </div>
+        </div>
+ 
+        <div class="proj-card">
+          <div class="proj-img small">
+            <img src="project2.jpg" alt="ICD Coding"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"/>
+            <div class="proj-img-ph"><i class="fa-solid fa-image"></i><span>project2.jpg</span></div>
+          </div>
+          <div class="proj-info">
+            <div class="proj-tags"><span>ICD-11</span><span>Coding</span></div>
+            <h3>ICD-11 Case Coding Portfolio</h3>
+            <p>A portfolio of 60+ coded clinical case studies across medicine, surgery, and OB/GYN.</p>
+            <a href="#" class="proj-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> View</a>
+          </div>
+        </div>
+ 
+        <div class="proj-card">
+          <div class="proj-img small">
+            <img src="project3.jpg" alt="Community Survey"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"/>
+            <div class="proj-img-ph"><i class="fa-solid fa-image"></i><span>project3.jpg</span></div>
+          </div>
+          <div class="proj-info">
+            <div class="proj-tags"><span>Public Health</span><span>Survey</span></div>
+            <h3>Community Health Access Survey</h3>
+            <p>Surveyed 150 households on healthcare access barriers and compiled a statistical report.</p>
+            <a href="#" class="proj-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> View</a>
+          </div>
+        </div>
+ 
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ═══ CTA ═══ -->
+  <section class="cta-section">
+    <div class="cta-inner">
+      <div class="cta-text">
+        <p class="label-tag light"><i class="fa-solid fa-handshake-simple"></i> Collaborations</p>
+        <h2>Open to internships,<br>research & attachments.</h2>
+      </div>
+      <a href="contact.html" class="btn-gold lg"><i class="fa-solid fa-paper-plane"></i> Reach Out to Zainab</a>
+    </div>
+  </section>
+ 
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo-mark sm">ZO</div>
+        <span>Oloyede Zainab</span>
+      </div>
+      <p><i class="fa-regular fa-copyright"></i> 2025 &nbsp;·&nbsp; Health Information Management Student</p>
+    </div>
+  </footer>
+ 
+  <script src="nav.js"></script>
+</body>
+</html>
